@@ -35,7 +35,11 @@ const LONG_PRESS_MS = 600;
 
 const remote = document.getElementById("remote");
 const keys = Object.fromEntries(
-  [...remote.querySelectorAll("button.key")].map((el) => [el.dataset.key, el]),
+  [
+    .../** @type {NodeListOf<HTMLButtonElement>} */ (
+      remote.querySelectorAll(".key")
+    ),
+  ].map((el) => [el.dataset.key, el]),
 );
 
 let vehicle = null;
