@@ -20,13 +20,13 @@ It also works as a folder theme: copy it to `MISS-ELS-UI/themes/honac/` (it has 
 
 Each key switches a light stage of the vehicle:
 
-| Key | Does |
-| --- | --- |
-| Optical and audible signals (pink) | Siren on with the first allowed tone (turning stage 1 on first when needed), or siren off |
-| Optical signals (blue) | Stage 1 |
+| Key                                                                                                                       | Does                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Optical and audible signals (pink)                                                                                        | Siren on with the first allowed tone (turning stage 1 on first when needed), or siren off                 |
+| Optical signals (blue)                                                                                                    | Stage 1                                                                                                   |
 | Alley light left / right, Takedown lights, PD lights (green), Stop matrix front / rear, Follow matrix rear, Amber signals | The stage with a matching name, e.g. "Takedown", "Alley links", "Stop voor", "Volg", "Amber" or "Warning" |
-| KK | Short press: the grille flashers stage. Hold: flashing high beams |
-| Power | Everything off, and the remote goes to standby; press again to switch it back on |
+| KK                                                                                                                        | Short press: the grille flashers stage. Hold: flashing high beams                                         |
+| Power                                                                                                                     | Everything off, and the remote goes to standby; press again to switch it back on                          |
 
 Keys without a matching stage on the vehicle are dimmed. To link keys to stages yourself, edit `buttons.json`: a number is a stage number, a text is matched against the stage names (a regular expression, case-insensitive). The `label` is the text on the housing.
 
