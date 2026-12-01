@@ -52,6 +52,8 @@ npm install      # also updates sdk/ to the latest 1.x theme SDK
 npm run dev      # http://localhost:5173, with a demo vehicle
 ```
 
+After `npm install`, editors like VS Code know the SDK's types (`jsconfig.json`) and check the JavaScript.
+
 ## License
 
 MIT
